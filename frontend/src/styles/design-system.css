@@ -1,0 +1,348 @@
+/**
+ * Design System: a16z Aesthetic + PancakeSwap Philosophy
+ * 
+ * a16z: Clean, minimal, professional, tech-forward
+ * PancakeSwap: Warm, friendly, accessible, user-centric
+ */
+
+:root {
+  /* Color Palette - Combining a16z sophistication with PancakeSwap warmth */
+  
+  /* a16z Actual Color Palette - Based on a16zcrypto.com */
+  --primary-50: #f5f0f8;  /* Light purplish-gray */
+  --primary-100: #e8ddf0;
+  --primary-200: #d1c4e9;  /* Lavender (newsletter card) */
+  --primary-300: #b8a5d8;
+  --primary-400: #9d86c5;
+  --primary-500: #7d5fb0;  /* Medium purple */
+  --primary-600: #63489a;
+  --primary-700: #4d3580;
+  --primary-800: #3a2661;
+  --primary-900: #281a42;
+  
+  /* PancakeSwap Accent Colors - User-centric vibrant teal */
+  --accent-50: #e6faf5;
+  --accent-100: #b3f0e0;
+  --accent-200: #80e6cb;
+  --accent-300: #4ddcb6;
+  --accent-400: #1ad2a1;
+  --accent-500: #00C09A;  /* PancakeSwap vibrant teal */
+  --accent-600: #009a7a;
+  --accent-700: #00745a;
+  
+  /* PancakeSwap Deep Indigo for Headlines */
+  --headline-color: #492167;  /* Deep indigo/purple */
+  
+  /* Neutral Colors - Clean and minimal (a16z inspired) */
+  --neutral-50: #fafafa;
+  --neutral-100: #f5f5f5;
+  --neutral-200: #e5e5e5;
+  --neutral-300: #d4d4d4;
+  --neutral-400: #a3a3a3;
+  --neutral-500: #737373;
+  --neutral-600: #525252;
+  --neutral-700: #404040;
+  --neutral-800: #262626;
+  --neutral-900: #171717;
+  
+  /* Semantic Colors */
+  --success: #10b981;
+  --success-light: #d1fae5;
+  --warning: #f59e0b;
+  --warning-light: #fef3c7;
+  --error: #ef4444;
+  --error-light: #fee2e2;
+  --info: #3b82f6;
+  --info-light: #dbeafe;
+  
+  /* Background Colors - a16z actual colors (light purplish-gray/lilac) */
+  --bg-primary: #fafafa;  /* Off-white */
+  --bg-secondary: #f5f0f8;  /* a16z light purplish-gray background */
+  --bg-tertiary: #faf9fc;
+  --bg-overlay: rgba(0, 0, 0, 0.5);
+  --bg-lavender: #D1C4E9;  /* a16z newsletter card color */
+  
+  /* Text Colors */
+  --text-primary: #171717;
+  --text-secondary: #525252;
+  --text-tertiary: #737373;
+  --text-inverse: #ffffff;
+  
+  /* Border Colors */
+  --border-light: #e5e5e5;
+  --border-medium: #d4d4d4;
+  --border-dark: #a3a3a3;
+  
+  /* Hover accent color - coherent palette */
+  --hover-tint: rgba(173, 216, 230, 0.15);  /* Light blue-green */
+  --hover-border: rgba(173, 216, 230, 0.4);
+  --hover-focus: rgba(173, 216, 230, 0.2);
+  --hover-focus-border: rgba(173, 216, 230, 0.6);
+  
+  /* Typography - Clean and readable */
+  --font-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue', sans-serif;
+  --font-mono: 'SF Mono', 'Monaco', 'Menlo', 'Consolas', 'Liberation Mono', monospace;
+  
+  /* Font Sizes - Following Uniswap/PancakeSwap best practices */
+  --text-xs: 12px;
+  --text-sm: 14px;
+  --text-base: 16px;
+  --text-lg: 18px;
+  --text-xl: 20px;
+  --text-2xl: 24px;
+  --text-3xl: 30px;
+  --text-4xl: 36px;  /* Token amounts - Uniswap standard */
+  --text-5xl: 48px;
+  
+  /* Font Weights */
+  --font-normal: 400;
+  --font-medium: 500;
+  --font-semibold: 600;
+  --font-bold: 700;
+  
+  /* Spacing - Generous white space (a16z aesthetic) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  
+  /* Border Radius - a16z subtle + PancakeSwap very rounded */
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 12px;  /* a16z subtle rounded corners */
+  --radius-xl: 16px;
+  --radius-2xl: 20px;
+  --radius-3xl: 24px;  /* PancakeSwap very rounded cards */
+  --radius-full: 9999px;
+  
+  /* Shadows - a16z minimal shadows */
+  --shadow-sm: 0 1px 3px 0 rgba(0, 0, 0, 0.08);
+  --shadow-md: 0 2px 4px 0 rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 4px 8px 0 rgba(0, 0, 0, 0.12);
+  --shadow-xl: 0 8px 16px 0 rgba(0, 0, 0, 0.15);
+  
+  /* Transitions - Smooth and polished */
+  --transition-fast: 150ms ease;
+  --transition-base: 200ms ease;
+  --transition-slow: 300ms ease;
+  
+  /* Z-index layers */
+  --z-dropdown: 1000;
+  --z-sticky: 1020;
+  --z-fixed: 1030;
+  --z-modal-backdrop: 1040;
+  --z-modal: 1050;
+  --z-popover: 1060;
+  --z-tooltip: 1070;
+}
+
+/* Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-sans);
+  background: var(--bg-primary);  /* White background - remove light purple */
+  min-height: 100vh;
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;  /* Prevent horizontal scroll */
+  /* overflow-y and height are controlled by App.jsx useEffect: hidden/100vh on homepage, default on function page */
+}
+
+html {
+  overflow-x: hidden;  /* Prevent horizontal scroll */
+  /* overflow-y and height are controlled by App.jsx useEffect: hidden/100vh on homepage, default on function page */
+}
+
+/* a16z Geometric Background Gradient (hero section style) */
+.hero-gradient-bg {
+  background: linear-gradient(
+    135deg,
+    rgba(16, 185, 129, 0.1) 0%,      /* Green */
+    rgba(251, 191, 36, 0.1) 25%,     /* Yellow */
+    rgba(251, 146, 60, 0.1) 50%,     /* Orange */
+    rgba(239, 68, 68, 0.1) 75%,      /* Red */
+    rgba(139, 92, 246, 0.1) 100%     /* Purple */
+  );
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-gradient-bg::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: 
+    radial-gradient(circle at 20% 30%, rgba(16, 185, 129, 0.15) 0%, transparent 50%),
+    radial-gradient(circle at 60% 50%, rgba(251, 191, 36, 0.15) 0%, transparent 50%),
+    radial-gradient(circle at 80% 70%, rgba(239, 68, 68, 0.15) 0%, transparent 50%);
+  pointer-events: none;
+}
+
+/* Typography Utilities */
+.text-token-amount {
+  font-size: var(--text-4xl);
+  font-weight: var(--font-semibold);
+  font-family: var(--font-mono);
+  letter-spacing: -0.5px;
+  line-height: 1.2;
+  color: var(--text-primary);
+}
+
+.text-usd-equivalent {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  font-weight: var(--font-medium);
+}
+
+/* Card Styles - a16z clean white cards with subtle rounded corners */
+.card {
+  background: var(--bg-primary);
+  border-radius: var(--radius-lg);  /* a16z subtle rounded */
+  box-shadow: var(--shadow-sm);
+  border: 1px solid var(--border-light);
+  transition: all var(--transition-base);
+}
+
+/* PancakeSwap style cards - very rounded */
+.card-pancake {
+  border-radius: var(--radius-3xl);  /* Very rounded like PancakeSwap */
+  box-shadow: var(--shadow-lg);
+}
+
+.card:hover {
+  box-shadow: var(--shadow-lg);
+}
+
+/* Button Base - Professional with warmth */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  padding: var(--space-4) var(--space-6);
+  border-radius: var(--radius-md);
+  font-size: var(--text-base);
+  font-weight: var(--font-semibold);
+  border: none;
+  cursor: pointer;
+  transition: all var(--transition-base);
+  min-height: 48px;
+  font-family: var(--font-sans);
+}
+
+.btn-primary {
+  background: var(--accent-500);  /* PancakeSwap vibrant teal */
+  color: var(--text-inverse);
+  box-shadow: var(--shadow-sm);
+  border-radius: var(--radius-lg);  /* More rounded like PancakeSwap */
+}
+
+.btn-primary:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-md);
+}
+
+.btn-primary:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.btn-secondary {
+  background: var(--bg-primary);
+  color: var(--primary-600);
+  border: 2px solid var(--primary-200);
+}
+
+.btn-secondary:hover:not(:disabled) {
+  background: var(--primary-50);
+  border-color: var(--primary-300);
+}
+
+.btn-warm {
+  background: linear-gradient(135deg, var(--accent-400) 0%, var(--accent-500) 100%);
+  color: var(--text-inverse);
+}
+
+.btn-warm:hover:not(:disabled) {
+  background: linear-gradient(135deg, var(--accent-500) 0%, var(--accent-600) 100%);
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-md);
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* Input Styles - PancakeSwap style soft purple/grey background */
+.input {
+  width: 100%;
+  padding: var(--space-4);
+  border: 1px solid var(--border-light);
+  border-radius: var(--radius-lg);  /* More rounded */
+  font-size: var(--text-base);
+  font-family: var(--font-mono);
+  transition: all var(--transition-base);
+  background: #E8EDF1;  /* PancakeSwap soft purple/grey input background */
+}
+
+.input:focus {
+  background: var(--bg-primary);  /* White on focus */
+}
+
+.input:focus {
+  outline: none;
+  border-color: var(--primary-500);
+  box-shadow: 0 0 0 3px var(--primary-100);
+}
+
+.input:disabled {
+  background: var(--bg-tertiary);
+  cursor: not-allowed;
+}
+
+/* Utility Classes */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: var(--space-6);
+}
+
+.gradient-bg {
+  background: linear-gradient(135deg, var(--primary-50) 0%, var(--accent-50) 100%);
+}
+
+.warm-gradient {
+  background: linear-gradient(135deg, var(--accent-100) 0%, var(--accent-200) 100%);
+}
+
+.professional-gradient {
+  background: linear-gradient(135deg, var(--primary-100) 0%, var(--primary-200) 100%);
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .text-token-amount {
+    font-size: var(--text-3xl);
+  }
+  
+  .container {
+    padding: var(--space-4);
+  }
+}

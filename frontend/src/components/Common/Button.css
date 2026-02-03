@@ -1,0 +1,118 @@
+.button {
+  background: var(--bg-primary) !important;  /* White background like AI & crypto idle state */
+  color: var(--text-primary) !important;  /* Dark gray text */
+  border: 1px solid #A6A6A6 !important;  /* 1px medium grey border - matches screenshot */
+  padding: var(--space-3) var(--space-5);  /* Generous padding around text */
+  border-radius: var(--radius-full);  /* Pill shape with rounded corners */
+  cursor: pointer;
+  font-size: var(--text-base);
+  font-weight: var(--font-semibold) !important;  /* Bold font weight - same as both buttons */
+  transition: background-color var(--transition-base), border-color var(--transition-base);  /* Smooth transitions */
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--space-2);
+  min-height: 40px;
+  font-family: var(--font-sans);
+  box-shadow: none;
+}
+
+.button:hover:not(.button-disabled) {
+  background: #DBCFFD !important;  /* Light purple background on hover */
+  color: var(--text-primary) !important;  /* Dark text on hover */
+  border: 1px solid #DBCFFD !important;  /* Border matches background on hover */
+  /* Same padding - no change */
+  transform: none;
+  box-shadow: none;
+}
+
+.button:active:not(.button-disabled) {
+  transform: translateY(0);
+}
+
+.button-disabled {
+  background: var(--bg-primary) !important;  /* White background like idle state */
+  color: var(--text-primary) !important;  /* Dark text like idle state */
+  border: 1px solid #A6A6A6 !important;  /* 1px medium grey border - matches screenshot */
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+  opacity: 0.5;  /* Slightly reduced opacity for disabled state */
+}
+
+.button-full-width {
+  width: 100%;
+}
+
+.button-small {
+  padding: 10px 16px;
+  font-size: 14px;
+  min-height: 40px;
+}
+
+.button-large {
+  padding: 18px 32px;
+  font-size: 18px;
+  min-height: 56px;
+}
+
+.button-primary {
+  background: var(--bg-primary) !important;  /* White background for idle state */
+  color: var(--text-primary) !important;  /* Dark text */
+  border: 1px solid #A6A6A6 !important;  /* 1px medium grey border - matches screenshot */
+  font-weight: var(--font-semibold) !important;  /* Bold font weight - consistent with all buttons */
+}
+
+.button-primary:hover:not(.button-disabled) {
+  background: #DBCFFD !important;  /* Light purple on hover */
+  color: var(--text-primary) !important;
+  border: 1px solid #DBCFFD !important;  /* Border matches background */
+}
+
+.button-secondary {
+  background: var(--bg-primary);
+  color: var(--primary-600);
+  border: 1px solid #A6A6A6 !important;  /* 1px medium grey border - matches screenshot */
+}
+
+.button-secondary:hover:not(.button-disabled) {
+  background: var(--primary-50);
+  border-color: var(--primary-300);
+}
+
+.button-warm {
+  background: linear-gradient(135deg, var(--accent-400) 0%, var(--accent-500) 100%);
+  color: var(--text-inverse);
+}
+
+.button-warm:hover:not(.button-disabled) {
+  background: linear-gradient(135deg, var(--accent-500) 0%, var(--accent-600) 100%);
+}
+
+.button-success {
+  background: var(--success);
+  color: var(--text-inverse);
+}
+
+.button-warning {
+  background: var(--warning);
+  color: var(--text-inverse);
+}
+
+.button-danger {
+  background: var(--error);
+  color: var(--text-inverse);
+}
+
+.button-spinner {
+  width: 16px;
+  height: 16px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-top-color: white;
+  border-radius: 50%;
+  animation: spin 0.6s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}

@@ -1,0 +1,46 @@
+{
+  "name": "polkadot-uniswapv2-dex",
+  "version": "1.0.0",
+  "description": "Uniswap V2 DEX implementation for Polkadot Hub TestNet",
+  "main": "index.js",
+  "scripts": {
+    "compile": "./hardhat-wrapper.sh compile",
+    "test": "./hardhat-wrapper.sh test",
+    "node": "./hardhat-wrapper.sh node",
+    "deploy": "./hardhat-wrapper.sh run scripts/deploy.js",
+    "deploy:local": "./hardhat-wrapper.sh run scripts/deploy.js --network localhost",
+    "deploy:testnet": "./hardhat-wrapper.sh run scripts/deploy.js --network polkadotHubTestnet",
+    "format": "prettier --write \"**/*.{js,sol,ts,tsx}\"",
+    "format:check": "prettier --check \"**/*.{js,sol,ts,tsx}\"",
+    "hardhat": "./hardhat-wrapper.sh"
+  },
+  "keywords": [
+    "hardhat",
+    "polkadot",
+    "smart-contracts",
+    "solidity",
+    "uniswap",
+    "dex"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "@parity/hardhat-polkadot": "^0.1.9",
+    "@types/node": "^24.10.1",
+    "dotenv": "^17.2.3",
+    "hardhat": "^2.22.0",
+    "solc": "0.8.26"
+  },
+  "dependencies": {
+    "viem": "^2.23.6",
+    "ethers": "^6.13.0"
+  },
+  "overrides": {
+    "cookie": "^0.7.0",
+    "lodash": "^4.17.21",
+    "tmp": "^0.2.3",
+    "undici": "^6.23.0",
+    "axios": "^1.7.9"
+  }
+}

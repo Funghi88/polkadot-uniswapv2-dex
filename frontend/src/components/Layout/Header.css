@@ -1,0 +1,123 @@
+.app-header {
+  background: var(--bg-primary);
+  border-bottom: 2px solid var(--border-medium);
+  padding: var(--space-4) 0;
+  margin-bottom: 0;  /* No margin, separator handles spacing */
+  box-shadow: none;  /* No shadow, clean like a16z */
+}
+
+.header-container {
+  width: 100%;  /* Full width to page edges */
+  margin: 0;  /* No margin */
+  padding: 0 var(--space-10);  /* Left/right padding for content alignment */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;  /* Vertically centered like a16z */
+  gap: var(--space-8);
+  min-height: 60px;  /* Consistent height */
+}
+
+.header-brand {
+  display: flex;
+  align-items: center;  /* Vertically center logo and text */
+  gap: var(--space-3);
+  flex-shrink: 0;
+}
+
+.header-brand-row {
+  display: flex;
+  align-items: center;  /* Vertically center logo and title */
+  gap: var(--space-3);
+}
+
+.header-title {
+  font-size: var(--text-2xl);
+  font-weight: var(--font-bold);
+  color: var(--text-primary);
+  margin: 0;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+.header-subtitle {
+  font-size: var(--text-sm);
+  color: var(--text-secondary);
+  font-weight: var(--font-normal);  /* Regular weight */
+  display: none;  /* Hide subtitle in header, keep it minimal like a16z */
+}
+
+.header-actions {
+  display: flex;
+  align-items: center;  /* Vertically center with logo */
+  gap: var(--space-4);
+  flex-shrink: 0;
+}
+
+.header-info {
+  display: flex;
+  align-items: center;
+  gap: var(--space-4);
+  padding: var(--space-2) var(--space-4);
+  background: var(--primary-50);  /* Light lavender/purple like a16z */
+  border-radius: var(--radius-full);  /* Pill-shaped like a16z */
+  border: 1px solid var(--primary-200);  /* Subtle purple border */
+}
+
+.network-badge {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+  font-size: var(--text-sm);
+  font-weight: var(--font-medium);
+  color: var(--text-secondary);
+  padding: var(--space-1) var(--space-3);
+  background: var(--primary-50);
+  border-radius: var(--radius-full);
+}
+
+.network-dot {
+  width: 8px;
+  height: 8px;
+  background: var(--primary-500);
+  border-radius: var(--radius-full);
+  display: inline-block;
+}
+
+.balance-display {
+  font-size: var(--text-sm);
+  font-weight: var(--font-semibold);
+  color: var(--text-primary);
+  font-family: var(--font-mono);
+}
+
+.account-display {
+  font-size: var(--text-sm);
+  font-weight: var(--font-medium);
+  color: var(--text-secondary);
+  font-family: var(--font-mono);
+  padding: var(--space-1) var(--space-3);
+  background: var(--bg-primary);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-light);
+}
+
+@media (max-width: 768px) {
+  .header-container {
+    padding: 0 var(--space-4);
+    gap: var(--space-4);
+  }
+
+  .header-brand {
+    gap: var(--space-2);
+  }
+
+  .header-title {
+    font-size: var(--text-xl);
+  }
+
+  .header-info {
+    flex-wrap: wrap;
+    gap: var(--space-2);
+    padding: var(--space-2) var(--space-3);
+  }
+}

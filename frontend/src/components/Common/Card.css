@@ -1,0 +1,25 @@
+.card {
+  background: var(--bg-primary);
+  border-radius: 0;  /* Squared corners */
+  box-shadow: none;  /* No shadow */
+  transition: all var(--transition-base);
+  border: 1px dashed var(--border-light);  /* Dashed outline */
+}
+
+.card:hover {
+  background: var(--bg-primary) !important;  /* Stay white on hover - no darkening */
+  border-color: var(--hover-border);
+  border-style: solid;  /* Dashed to solid on hover */
+}
+
+.card-padding-small {
+  padding: 16px;
+}
+
+.card-padding-medium {
+  padding: 24px;
+}
+
+.card-padding-large {
+  padding: 32px;
+}
